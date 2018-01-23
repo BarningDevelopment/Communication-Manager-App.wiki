@@ -3,3 +3,8 @@ ww =barning81234
 
 github:BarningDevelopment
 ww = barning81234
+
+slack:barningdevelopment@slack.com
+ww=barning81234
+
+travis = github account
